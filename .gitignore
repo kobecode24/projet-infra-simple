@@ -1,0 +1,55 @@
+# Vagrant local state
+.vagrant/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Database dumps (optional)
+*.sql
+
+# Editor/project files
+*.swp
+*.swo
+*.bak
+*.tmp
+*.~*
+
+# Node.js dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode settings
+.vscode/
+
+# JetBrains IDEs (IntelliJ, PyCharm, etc.)
+.idea/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Eclipse
+.project
+.classpath
+.c9/
+.settings/
+
+# NetBeans
+nbproject/
+
+# Mac Finder
+.AppleDouble
+.LSOverride
+
+# Windows image file caches
+ehthumbs.db
+Desktop.ini
+
+/website/
